@@ -1,0 +1,6 @@
+{
+  "name": "Vaani AI",
+  "description": "A futuristic AI communication assistant for natural, polite, and confident conversations across Hindi, Hinglish, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

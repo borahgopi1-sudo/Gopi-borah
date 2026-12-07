@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Vaani AI</string>
+    <string name="app_tagline">Future Voice &amp; Talk Companion</string>
+
+    <!-- Navigation -->
+    <string name="nav_talk">Talk</string>
+    <string name="nav_polish">Polish</string>
+    <string name="nav_bridge">Bridge</string>
+    <string name="nav_practice">Practice</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_vaani_orb">Vaani AI luminous glass voice sphere</string>
+    <string name="cd_bridge_banner">Harmonizing soundwaves representing two-person conversation</string>
+    <string name="cd_settings">Open assistant preferences</string>
+    <string name="cd_toggle_autospeak">Toggle automatic voice playback</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_voice_input">Start voice input</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_speak_aloud">Speak message aloud</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_share_message">Share message</string>
+    <string name="cd_swap_languages">Swap languages</string>
+    <string name="cd_expand_card">Show full screen to other person</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_chat">Start fresh conversation</string>
+
+    <!-- Talk Screen -->
+    <string name="talk_hero_title">Namaste, main Vaani hoon</string>
+    <string name="talk_hero_subtitle">Kisi se bhi pyar, izzat aur confidence se baat karne ke liye puchho ya bolo.</string>
+    <string name="talk_input_hint">Kuch bhi likho ya mic dabao…</string>
+    <string name="talk_listening_status">Sun rahi hoon… bolte raho</string>
+    <string name="talk_thinking">Vaani soch rahi hai…</string>
+    <string name="talk_starters_heading">Quick Starters</string>
+    <string name="talk_style_label">Style</string>
+
+    <!-- Polish (Achchi Baat Studio) -->
+    <string name="polish_title">Achchi Baat Studio</string>
+    <string name="polish_subtitle">Turn rough thoughts or tough messages into warm, impressive words.</string>
+    <string name="polish_mode_rewrite">Rewrite My Words</string>
+    <string name="polish_mode_reply">Reply To Them</string>
+    <string name="polish_hint_rewrite">Example: Kal main nahi aa sakta, bahut kaam hai…</string>
+    <string name="polish_hint_reply">Example: Unhone bola “Tumne abhi tak reply kyu nahi kiya?”</string>
+    <string name="polish_who_label">Talking to</string>
+    <string name="polish_tone_label">Desired tone</string>
+    <string name="polish_generate_cta">Craft 3 Smart Ways</string>
+    <string name="polish_generating">Crafting warm replies…</string>
+    <string name="polish_warmth_label">Warmth</string>
+    <string name="polish_delivery_tip">Delivery &amp; Tone Tip</string>
+    <string name="polish_empty_hint">Enter what you want to say above and pick who you are talking to.</string>
+
+    <!-- Bridge (2-Person Live Interpreter) -->
+    <string name="bridge_title">Live Talk Bridge</string>
+    <string name="bridge_subtitle">Talk smoothly with another person across languages with natural politeness.</string>
+    <string name="bridge_polite_toggle">Make words extra polite &amp; warm</string>
+    <string name="bridge_person_a">You</string>
+    <string name="bridge_person_b">Other Person</string>
+    <string name="bridge_input_a_hint">Aap kya bolna chahte ho…</string>
+    <string name="bridge_input_b_hint">Type what they said…</string>
+    <string name="bridge_speak_a">Speak (You)</string>
+    <string name="bridge_speak_b">Speak (Them)</string>
+    <string name="bridge_pronunciation">Say it like:</string>
+    <string name="bridge_meaning">Tone &amp; meaning:</string>
+    <string name="bridge_show_card_hint">Show this screen to the other person</string>
+
+    <!-- Practice (Roleplay Coach) -->
+    <string name="practice_title">Confidence Roleplay</string>
+    <string name="practice_subtitle">Practice real conversations safely and get instant politeness feedback.</string>
+    <string name="practice_custom_title">Custom Situation</string>
+    <string name="practice_custom_person_hint">Who? (e.g., Neighbour, Client, Crush)</string>
+    <string name="practice_custom_topic_hint">Situation (e.g., Borrowing bike politely)</string>
+    <string name="practice_start_custom">Start Practice</string>
+    <string name="practice_input_hint">Speak or type your reply…</string>
+    <string name="practice_coach_tip">Coach Tip</string>
+    <string name="practice_better_way">Smoother phrasing</string>
+    <string name="practice_politeness">Politeness</string>
+    <string name="practice_clarity">Clarity</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Assistant Preferences</string>
+    <string name="settings_language">Preferred Language</string>
+    <string name="settings_theme">Visual Theme</string>
+    <string name="settings_autospeak">Auto-speak AI replies</string>
+    <string name="settings_autospeak_desc">Automatically reads replies out loud like a live voice assistant.</string>
+    <string name="settings_voice_speed">Voice speed</string>
+    <string name="settings_reset_session">Clear current session history</string>
+    <string name="settings_done">Done</string>
+
+    <!-- Actions & feedback -->
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_share">Share</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="error_mic_permission">Microphone permission is needed for live voice input.</string>
+    <string name="error_speech_unavailable">On-device speech recognition is unavailable here. You can still type and use voice playback.</string>
+    <string name="error_timeout">Vaani took too long to respond. Please tap retry.</string>
+    <string name="error_empty_response">Empty response received. Please try again.</string>
+    <string name="share_chooser_title">Send message via</string>
+</resources>
